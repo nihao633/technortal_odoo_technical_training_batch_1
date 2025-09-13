@@ -1,0 +1,1 @@
+# technortal_odoo_technical_training_batch_1
